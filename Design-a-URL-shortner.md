@@ -32,6 +32,7 @@ Now, we need a function f(x) which takes the long URL and returns the short URL 
 > <br>Thus the short URL would be 2TX.
 
 **Flow Diagram:**
+
 ![figure-8-7-A3ZKM2XP](https://user-images.githubusercontent.com/59416083/209809119-1783239c-dc88-4c51-a4b9-c8e618056c23.svg)
 
 **Storage:**
