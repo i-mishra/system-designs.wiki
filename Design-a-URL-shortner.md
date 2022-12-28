@@ -31,5 +31,13 @@ Now, we need a function f(x) which takes the long URL and returns the short URL 
 > <br>11157 = 2 x 62^2 + 55 x 62^1 + 59 x 62^0 = [2, 55, 59] -> [2, T, X]
 > <br>Thus the short URL would be 2TX.
 
-![figure-8-7-A3ZKM2XP](https://user-images.githubusercontent.com/59416083/209809022-6398bfc4-0a42-4414-ac6d-2e1ea6bdd905.jpg)
+**Flow Diagram:**
+
+![figure-8-7-A3ZKM2XP](https://user-images.githubusercontent.com/59416083/209809119-1783239c-dc88-4c51-a4b9-c8e618056c23.svg)
+
+**Storage:**
+Considering the volume, we need to store the values in relation database. The simplified version of the table contains 3 columns: id, shortURL, longURL. As there will be more reads than write, we also should be maintaining the cache.
+
+
+
 
