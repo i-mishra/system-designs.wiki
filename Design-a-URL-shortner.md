@@ -32,10 +32,10 @@ Now, we need a function f(x) which takes the long URL and returns the short URL 
 > <br>Thus the short URL would be 2TX.
 
 **Flow Diagram:**
-
 ![figure-8-7-A3ZKM2XP](https://user-images.githubusercontent.com/59416083/209809119-1783239c-dc88-4c51-a4b9-c8e618056c23.svg)
 
 **Storage:**
+
 Considering the volume, we need to store the values in relation database. The simplified version of the table contains 3 columns: id, shortURL, longURL. As there will be more reads than write, we also should be maintaining the cache.
 
 
